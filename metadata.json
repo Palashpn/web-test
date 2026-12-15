@@ -1,0 +1,8 @@
+{
+  "name": "CampusCard Studio",
+  "description": "Create academic student ID cards with college logo, student photo, enrollment dates, and export in high-resolution JPG or print-ready PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
